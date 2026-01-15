@@ -40,6 +40,7 @@ public:
 	    if(current->next == nullptr && Level == counFlip)
 	    {
 		node* newNode= new node{num, nullptr,nullptr};
+		current->next = newNode;
 	    }
 	}
     }
